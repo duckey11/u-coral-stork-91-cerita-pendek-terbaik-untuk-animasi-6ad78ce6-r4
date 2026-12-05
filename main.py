@@ -21,7 +21,7 @@ STORY = (
     "Surat untuk ibu yang bekerja jauh, yang tak pernah ia kirim.\n"
     "\n"
     "Keesokan senja, angin naik dari laut. Sinta berlari kecil, benang "
-    "bergetar di tangannya, dan layangan itu terangkat, makin tinggi sampai "
+    "bergetar di tangannya, dan layangan itu melambung, makin tinggi sampai "
     "menjadi titik warna di langit jingga.\n"
     "\n"
     "Tiba-tiba benang putus. Sinta terdiam, lalu melambai. Layangan itu "
